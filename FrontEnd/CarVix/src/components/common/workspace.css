@@ -1,0 +1,167 @@
+.admin-shell aside {
+  overflow-y: auto;
+}
+.admin-shell main {
+  min-width: 0;
+}
+.work {
+  max-width: 1300px;
+  margin: auto;
+  overflow-wrap: anywhere;
+}
+.work fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 22px 0;
+}
+.work .work-card,
+.work-stats > div,
+.work form {
+  padding: 20px;
+  background: var(--surface, #161618);
+  border: 1px solid var(--line, #303034);
+  border-radius: 16px;
+  margin: 14px 0;
+}
+.work-row,
+.work .work-card,
+.work form {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.work .work-card > strong {
+  flex: 1 1 200px;
+}
+.work form {
+  align-items: end;
+  background: var(--surface, #101012);
+  width: 100%;
+  box-sizing: border-box;
+}
+.work label {
+  display: grid;
+  gap: 7px;
+  color: var(--muted, #ccc);
+  font-size: 14px;
+  flex: 1 1 175px;
+  min-width: 0;
+}
+.work :is(button, a, input, select, textarea) {
+  font: inherit;
+  color: var(--ink, white);
+  background: var(--soft, #242428);
+  border: 1px solid var(--line, #39393d);
+  padding: 11px 14px;
+  border-radius: 9px;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.work :is(button, a) {
+  cursor: pointer;
+  text-decoration: none;
+}
+.work button[type="submit"],
+.work a {
+  background: #ff7100;
+  color: black;
+  font-weight: bold;
+}
+.work :is(button, a):hover {
+  border-color: #ff7100;
+}
+.work button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.work input[type="checkbox"] {
+  accent-color: var(--accent-text, #ff7100);
+}
+.work img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.work-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+  gap: 12px;
+  text-transform: capitalize;
+  color: var(--muted, #bbb);
+}
+.work-stats b {
+  display: block;
+  margin-top: 10px;
+  color: var(--accent-text, #ff7918);
+  font-size: 24px;
+}
+.work [role="alert"] {
+  color: var(--accent-text, #ff8770);
+}
+.work [role="status"] {
+  color: var(--success, #8fe5b2);
+}
+.work h2 {
+  font: 700 21px Arial;
+  margin: 24px 0 12px;
+}
+.work small {
+  display: block;
+  color: var(--muted, #bbb);
+  line-height: 1.7;
+}
+.work progress {
+  accent-color: var(--accent-text, #ff7100);
+  max-width: 100%;
+}
+.work details {
+  width: 100%;
+}
+.work summary {
+  cursor: pointer;
+  color: var(--accent-text, #ff852a);
+}
+
+.work-stats > div span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.work-stats > div svg {
+  color: var(--accent-text, #ff811f);
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  box-sizing: border-box;
+  background: #ff740018;
+  border-radius: 10px;
+  flex: none;
+}
+.work-stats > div:hover {
+  background: var(--soft, #211a16);
+  border-color: #ff7815;
+  box-shadow: 0 7px 22px #0003;
+}
+.work-stats > div:hover svg {
+  background: #ff7815;
+  color: #121212;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .work-stats > div,
+  .work-stats > div svg {
+    transition:
+      background 0.2s,
+      color 0.2s,
+      border-color 0.2s,
+      transform 0.2s;
+  }
+  .work-stats > div:hover {
+    transform: translateY(-3px);
+  }
+}

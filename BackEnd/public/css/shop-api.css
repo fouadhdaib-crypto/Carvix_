@@ -1,0 +1,300 @@
+/* Loading and API state styling for the live customer catalog and cart. */
+[hidden] {
+    display: none !important;
+}
+
+.shop-pagination button {
+    min-width: 42px;
+    min-height: 42px;
+    display: grid;
+    place-items: center;
+    padding-inline: 12px;
+    border: 1px solid var(--shop-line);
+    border-radius: 5px;
+    background: #fff;
+    color: var(--shop-ink);
+    font: inherit;
+    cursor: pointer;
+}
+
+.shop-pagination button:disabled {
+    cursor: not-allowed;
+    opacity: .45;
+}
+
+.shop-pagination button:focus-visible,
+.shop-product-image:focus-visible,
+.shop-product-name:focus-visible {
+    outline: 3px solid #ff7a16;
+    outline-offset: 3px;
+}
+
+.shop-account .shop-popover-panel form {
+    margin: 0;
+    border-block-start: 1px solid #e9edf3;
+}
+
+.shop-account .shop-popover-panel form button {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 8px;
+    border: 0;
+    background: transparent;
+    color: var(--shop-ink);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+.shop-account .shop-popover-panel form button:hover {
+    color: #c34f0b;
+}
+
+.shop-account .shop-popover-panel form button:focus-visible {
+    outline: 3px solid #ff7a16;
+    outline-offset: 2px;
+}
+
+.shop-alert > p {
+    margin: 0;
+}
+
+.shop-product-card .shop-price {
+    font-size: 13px;
+}
+
+.shop-cart-layout [data-cart-totals] {
+    margin-block: 16px;
+}
+
+.shop-cart-layout [data-cart-totals] .shop-summary-total {
+    margin-block: 8px;
+}
+
+.shop-cart-layout [data-cart-checkout].is-disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.shop-make-filter {
+    margin-block: 28px 38px;
+}
+
+.shop-make-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 14px;
+}
+
+.shop-make-card {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 12px;
+    border: 1px solid var(--shop-line);
+    border-radius: 9px;
+    background: #fff;
+    color: var(--shop-ink);
+    font: inherit;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.shop-make-card:hover {
+    transform: translateY(-2px);
+    border-color: #ff7a16;
+    box-shadow: 0 12px 28px #0a173312;
+}
+
+.shop-make-card[aria-pressed="true"] {
+    border: 2px solid #ff7417;
+    background: #fff8f1;
+    box-shadow: 0 0 0 3px #ff74171c;
+}
+
+.shop-make-card:focus-visible,
+.shop-part-card:focus-visible {
+    outline: 3px solid #ff7a16;
+    outline-offset: 3px;
+}
+
+.shop-make-logo {
+    width: 100%;
+    height: 92px;
+    display: grid;
+    place-items: center;
+    padding: 8px;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.shop-make-logo img {
+    max-width: 100%;
+    max-height: 82px;
+    object-fit: contain;
+}
+
+.shop-make-name {
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.shop-make-action,
+.shop-part-action {
+    color: #bd4b08;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.shop-part-filter {
+    margin-block-start: 28px;
+    padding-block-start: 24px;
+    border-block-start: 1px solid var(--shop-line);
+    scroll-margin-top: 160px;
+}
+
+.shop-part-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+}
+
+.shop-part-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 0 0 14px;
+    border: 1px solid var(--shop-line);
+    border-radius: 9px;
+    background: #fff;
+    color: var(--shop-ink);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.shop-part-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px #0a173312;
+}
+
+.shop-part-card[aria-pressed="true"] {
+    border: 2px solid #ff7417;
+    background: #fff8f1;
+}
+
+.shop-part-image {
+    position: relative;
+    height: 150px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #edf1f6;
+}
+
+.shop-part-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+
+.shop-part-card:hover .shop-part-image img {
+    transform: scale(1.04);
+}
+
+.catalog-search-panel {
+    margin-block: 26px 18px;
+}
+
+.catalog-search-panel h2 {
+    margin-block: 0 16px;
+}
+
+.catalog-search-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1fr) auto;
+    align-items: end;
+    gap: 16px;
+}
+
+.catalog-search-actions {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.catalog-results {
+    scroll-margin-top: 164px;
+}
+
+.catalog-results [data-products-grid],
+.catalog-results [data-products-empty] {
+    scroll-margin-top: 164px;
+}
+
+.shop-part-image-label {
+    position: absolute;
+    inset-inline-start: 10px;
+    inset-block-end: 10px;
+    padding: 5px 8px;
+    border-radius: 4px;
+    background: #0a1733e8;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.shop-part-name,
+.shop-part-action {
+    margin-inline: 13px;
+}
+
+.shop-part-name {
+    font-size: 16px;
+    font-weight: 800;
+}
+
+[data-products-grid],
+[data-products-empty] {
+    scroll-margin-top: 165px;
+}
+
+@media (max-width: 760px) {
+    [data-products-grid],
+    [data-products-empty] {
+        scroll-margin-top: 130px;
+    }
+
+    .shop-cart-layout .shop-table {
+        min-width: 680px;
+    }
+
+    .shop-make-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-part-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .catalog-search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-part-filter,
+    .catalog-results,
+    .catalog-results [data-products-grid],
+    .catalog-results [data-products-empty] {
+        scroll-margin-top: 130px;
+    }
+}

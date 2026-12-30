@@ -1,0 +1,5 @@
+@props(['product'])
+<article class="shop-product-card">
+    <a class="shop-product-image" href="{{ route('shop.product', $product['slug']) }}"><img src="{{ $product['image'] ?? asset('images/carvix-engine.jpg') }}" alt="{{ $product['name'] }}" loading="lazy"><span class="shop-product-tag">{{ $product['tag'] ?? 'CARVIX PICK' }}</span><button class="shop-heart" type="button" aria-label="Save {{ $product['name'] }}" data-wishlist-toggle>♡</button></a>
+    <div class="shop-product-copy"><div class="shop-product-meta">{{ $product['brand'] }} <span>·</span> {{ $product['sku'] }}</div><a href="{{ route('shop.product', $product['slug']) }}" class="shop-product-name">{{ $product['name'] }}</a><x-shop.rating :rating="$product['rating'] ?? 4.7" :count="$product['reviews'] ?? 82"/><div class="shop-product-fit"><x-shop.compat-badge :state="$product['fit'] ?? 'confirmed'" /></div><div class="shop-product-bottom"><x-shop.price :amount="$product['price']"/><a class="shop-mini-link" href="{{ route('shop.product', $product['slug']) }}" aria-label="View {{ $product['name'] }}">View part <span aria-hidden="true">↗</span></a></div></div>
+</article>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      // Apply the saved theme before the first paint.
+      if (localStorage.getItem("carvix.theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+    <link rel="icon" href="data:," />
+    <meta charset="UTF-8" />
+    <meta name="theme-color" content="#090909" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CarVix | Every part. Perfect fit.</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

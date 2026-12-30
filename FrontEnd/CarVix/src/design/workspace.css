@@ -1,0 +1,243 @@
+.admin-shell.admin-ui {
+  --sidebar-bg: var(--surface);
+  --sidebar-width: clamp(230px, 19vw, 270px);
+  font:
+    15px/1.48 "Segoe UI",
+    Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.admin-shell.admin-ui.cv-collapsed {
+  --sidebar-width: 76px;
+}
+.admin-ui :is(#admin-sidebar, #seller-sidebar) {
+  border-right: 1px solid var(--line);
+  gap: 22px;
+}
+.admin-ui :is(#admin-sidebar, #seller-sidebar) strong {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  margin: 0 22px 9px;
+}
+.admin-ui:not(.cv-collapsed)
+  :is(#admin-sidebar, #seller-sidebar)
+  [role="navigation"]
+  a {
+  width: calc(100% - 20px);
+  margin: 3px 10px;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 10px 13px;
+  font-size: 15px;
+  gap: 12px;
+}
+.admin-ui
+  :is(#admin-sidebar, #seller-sidebar)
+  [role="navigation"]
+  a:not(.active):hover {
+  background: var(--soft);
+  color: var(--ink);
+}
+.admin-ui :is(#admin-sidebar, #seller-sidebar) [role="navigation"] a.active {
+  background: #ff690a19;
+  color: var(--accent-text);
+}
+.admin-shell .admin-bar.cv-bar {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 22px;
+  background: var(--page);
+  gap: 16px;
+}
+.admin-ui .work .workspace-trail {
+  position: static;
+  transform: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font:
+    13px/1.4 "Segoe UI",
+    sans-serif;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.admin-ui .work .workspace-trail a {
+  color: var(--ink);
+  background: none;
+  padding: 0;
+  border: none;
+  font-weight: 600;
+}
+.admin-ui .work .workspace-trail a:hover {
+  color: var(--accent-text);
+}
+.admin-ui .work h1 {
+  font:
+    700 clamp(26px, 2.3vw, 38px)/1.18 "Segoe UI",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.035em;
+  transform: none;
+  text-transform: none;
+  margin: 0 0 20px;
+}
+.admin-ui
+  .work
+  :is(
+    .work-card,
+    .admin-records,
+    .dash-panel,
+    .cv-records,
+    .work-stats > div,
+    form,
+    .cv-empty
+  ) {
+  border-radius: var(--radius);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+.admin-ui .work .work-stats {
+  gap: 14px;
+}
+.admin-ui .work .work-stats > div {
+  background: linear-gradient(125deg, var(--surface), var(--soft));
+  padding: 18px;
+}
+.admin-ui .work .work-stats b {
+  color: var(--ink);
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+.admin-ui .work .work-stats > div:has(a):hover {
+  border-color: var(--accent-text);
+}
+.admin-ui
+  .work
+  :is(
+    input:not([type="checkbox"], [type="radio"], [type="file"]),
+    select,
+    textarea
+  ) {
+  background: var(--page);
+  color: var(--ink);
+  border-color: var(--muted);
+  border-radius: 7px;
+  font-size: 14px;
+}
+.admin-ui .work table {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.admin-ui .work table th {
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.admin-ui .work table td {
+  border-color: var(--line);
+  vertical-align: middle;
+}
+.admin-ui .work table tbody tr:hover {
+  background: var(--soft);
+}
+.admin-ui .work .cv-actions {
+  gap: 7px;
+}
+.admin-ui .work .cv-actions button {
+  border-radius: 7px;
+  min-height: 36px;
+  font-size: 13px;
+}
+.admin-ui .work .cv-pager {
+  padding-block: 12px;
+  gap: 12px;
+}
+.admin-ui .work .cv-pager button {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.admin-ui .work .cv-pager button:enabled:hover {
+  border-color: var(--accent-text);
+}
+.admin-ui .work .cv-panel-title {
+  background: var(--surface);
+  border-color: var(--line);
+}
+.admin-ui .work .cv-panel-content {
+  background: var(--page);
+}
+.admin-ui .work .cv-empty {
+  padding: 32px 18px;
+  text-align: center;
+  color: var(--muted);
+}
+.admin-ui .work p[role="alert"] {
+  padding: 14px;
+  border: 1px solid #ea535346;
+  border-radius: 8px;
+  background: #dc454512;
+}
+@media (max-width: 800px) {
+  .admin-shell .admin-bar.cv-bar {
+    margin-bottom: 14px;
+    min-height: 56px;
+    height: auto;
+    padding: 10px 0;
+    gap: 10px;
+  }
+  .admin-ui .work .work-stats > div {
+    padding: 12px;
+  }
+  .admin-ui .work .work-stats b {
+    font-size: 22px;
+  }
+  .admin-ui .work .work-stats {
+    gap: 9px;
+  }
+  .admin-ui .work .work-card {
+    padding: 14px;
+  }
+}
+.admin-ui .work .account-heading {
+  color: #fff;
+  background-color: #16171b;
+}
+.admin-ui .work .account-heading small {
+  color: #e3e5eb;
+}
+.admin-ui .work .password-form {
+  gap: 16px;
+  border-top: 3px solid var(--orange);
+}
+.admin-ui .work .cv-skeleton > div {
+  background-color: var(--soft);
+}
+.admin-ui .work .cv-panel .cv-panel-title h2 {
+  line-height: 1.28;
+}
+.admin-ui .work .cv-actions button:focus-visible {
+  outline-offset: 1px;
+}
+.admin-ui .work .cv-records {
+  background: var(--surface);
+}
+.admin-ui .work .cv-section {
+  row-gap: 12px;
+}
+.admin-ui .work .cv-panel button.danger {
+  color: var(--danger);
+}
+.admin-ui .work .cv-panel:focus {
+  outline: none;
+}
+.admin-ui .work .cv-panel:focus-visible {
+  outline: 2px solid var(--accent-text);
+}
+.admin-ui .work .cv-panel::backdrop {
+  background: #030507aa;
+}

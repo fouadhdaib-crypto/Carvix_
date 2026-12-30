@@ -1,0 +1,70 @@
+.shop-blueprint {
+  --trace: #ff791d;
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset: -36px calc(-1 * var(--edge)) 0;
+  overflow: hidden;
+  color: #d2deeb;
+  background:
+    radial-gradient(ellipse at 73% 21%, #ff60002e, transparent 39%),
+    linear-gradient(#8999b414 1px, transparent 1px) 0 0 / 26px 26px,
+    linear-gradient(90deg, #8999b414 1px, transparent 1px) 0 0 / 26px 26px;
+  mask-image: linear-gradient(black 45%, transparent);
+}
+.shop-blueprint svg {
+  position: absolute;
+  top: 2px;
+  right: var(--edge);
+  width: min(65%, 560px);
+  height: calc(76px + clamp(30px, 3vw, 52px) * 1.09);
+  transform: translate(var(--dx, 0px), var(--dy, 0px));
+  transition: transform 450ms ease-out;
+}
+.draft-guides {
+  opacity: 0.32;
+  stroke-width: 1;
+}
+[data-theme="light"] .shop-blueprint {
+  color: #3c495a;
+  --trace: #c55000;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .draft-body path {
+    stroke-dasharray: 1;
+    animation: draw-car 1.55s ease-out;
+  }
+  @keyframes draw-car {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+@media (max-width: 680px) {
+  .shop-blueprint {
+    top: -16px;
+  }
+  .shop-blueprint svg {
+    width: 56%;
+    right: 0;
+    height: 76px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shop-blueprint svg {
+    transform: none;
+  }
+}
+.catalog-intro {
+  position: relative;
+  isolation: isolate;
+  display: flow-root;
+}
+@media (max-width: 370px) {
+  .shop-blueprint svg {
+    width: 49%;
+  }
+}

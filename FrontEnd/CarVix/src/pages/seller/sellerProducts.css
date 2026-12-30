@@ -1,0 +1,94 @@
+.seller-product-form,
+.seller-listing {
+  margin: 18px 0;
+  background: var(--surface, #161618);
+  padding: 22px;
+  border: 1px solid var(--line, #323235);
+  border-radius: 14px;
+}
+.seller-product-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.seller-product-form label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.seller-product-form fieldset,
+.seller-product-form [role="alert"],
+.seller-product-form .cv-cta {
+  grid-column: 1/-1;
+  min-width: 0;
+}
+.seller-product-form fieldset {
+  border: 1px solid var(--line, #414146);
+  border-radius: 10px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+}
+.seller-product-form select,
+.seller-product-form textarea,
+.seller-product-form input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 12px;
+  background: var(--surface, #101012);
+  border: 1px solid var(--line, #414146);
+  color: var(--ink, white);
+  border-radius: 8px;
+  font: inherit;
+}
+.seller-product-form .seller-variant {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.seller-product-form input[type="checkbox"] {
+  accent-color: var(--accent-text, var(--orange));
+}
+.seller-product-form button[type="button"],
+.seller-product-form legend {
+  color: var(--accent-text, var(--orange));
+}
+.seller-product-form .cv-cta {
+  justify-self: start;
+}
+.seller-product-form [role="alert"] {
+  color: var(--danger, #ff9587);
+}
+.seller-listing {
+  overflow-wrap: anywhere;
+}
+
+.admin-ui .work .seller-product-form .part-assistant {
+  width: 100%;
+  background: linear-gradient(130deg, var(--soft, #271c14), var(--surface, #121214) 65%);
+  border-color: #73401c;
+}
+.part-assistant legend {
+  color: var(--accent-text, #ff923f);
+  font-weight: 700;
+  padding: 0 6px;
+}
+.part-assistant legend svg {
+  vertical-align: middle;
+}
+.admin-ui .work .part-assistant img {
+  width: 100%;
+  height: 145px;
+  object-fit: contain;
+  background: var(--surface, #101012);
+  border-radius: 10px;
+}
+.part-draft {
+  display: grid;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+.part-assistant small {
+  color: var(--muted, #c5c5cb);
+  display: block;
+}

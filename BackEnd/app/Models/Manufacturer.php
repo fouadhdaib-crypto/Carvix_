@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+class Manufacturer extends Model
+{
+    protected $fillable = ['name'];
+
+    public function products(): HasMany
+    {
+        return $this->hasMany(Product::class);
+    }
+
+    public function sellers(): BelongsToMany
+    {
+        return $this->belongsToMany(Seller::class, 'seller_manufacturer')->withTimestamps();
+    }
+}

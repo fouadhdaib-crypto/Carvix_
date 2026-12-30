@@ -1,0 +1,581 @@
+.admin-ui {
+  color-scheme: dark;
+}
+
+.admin-shell :is(#admin-sidebar, #seller-sidebar) {
+  scrollbar-width: none;
+}
+.admin-shell :is(#admin-sidebar, #seller-sidebar)::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 801px) {
+  :is(#admin-sidebar, #seller-sidebar) .sidebar-head button {
+    position: fixed;
+    top: 50%;
+    left: var(--sidebar-width);
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid #ff7815;
+    background: var(--surface, #19191b);
+    color: var(--accent-text, #ff7815);
+    box-shadow: 0 3px 12px #0006;
+    cursor: pointer;
+  }
+  :is(#admin-sidebar, #seller-sidebar) .sidebar-head button:hover {
+    background: #ff7815;
+    color: #101010;
+  }
+  .admin-shell.cv-collapsed {
+    --sidebar-width: 76px;
+  }
+  .cv-collapsed :is(#admin-sidebar, #seller-sidebar) strong {
+    display: none;
+  }
+  .cv-collapsed :is(#admin-sidebar, #seller-sidebar) .logo {
+    display: block;
+    width: 40px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+  .cv-collapsed .sidebar-head .logo svg {
+    display: block;
+    width: 140px;
+    max-width: none;
+    height: auto;
+  }
+  .cv-collapsed :is(#admin-sidebar, #seller-sidebar) [role="navigation"] a,
+  .cv-collapsed :is(#admin-sidebar, #seller-sidebar) > button {
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+    font-size: 0;
+    border-radius: 0;
+  }
+}
+@media (min-width: 801px) and (max-height: 860px) {
+  .admin-shell :is(#admin-sidebar, #seller-sidebar) {
+    padding-block: 14px;
+    gap: 14px;
+  }
+  :is(#admin-sidebar, #seller-sidebar) [role="navigation"] a,
+  :is(#admin-sidebar, #seller-sidebar) > button {
+    min-height: max(40px, 6.7vh);
+  }
+}
+.cv-bar {
+  gap: 18px;
+}
+
+.cv-question button {
+  background: var(--soft, #212125);
+  color: var(--ink, white);
+  border: 1px solid var(--line, #39393e);
+  border-radius: 10px;
+  padding: 9px;
+  display: inline-flex;
+  cursor: pointer;
+}
+.cv-bar .bar-store {
+  margin-left: auto;
+}
+.cv-bar .bar-user {
+  font-weight: 600;
+  max-width: 55%;
+  overflow-wrap: anywhere;
+}
+.cv-bar .bar-user :is(img, b) {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--warm, #392518);
+  color: var(--accent-text, #ff8839);
+  flex: none;
+}
+.cv-bar .bar-user small {
+  display: block;
+  font: 12px "Segoe UI";
+  text-transform: capitalize;
+  color: var(--muted, #aaa);
+}
+@media (max-width: 800px) {
+  .sidebar-head {
+    display: none;
+  }
+  .cv-bar .bar-store {
+    margin: 0;
+  }
+}
+.cv-toast {
+  position: fixed;
+  z-index: 50;
+  bottom: 22px;
+  right: 18px;
+  padding: 15px 22px;
+  background: #172b22;
+  color: #88efba;
+  border: 1px solid #336147;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px #0006;
+}
+.admin-ui .work small {
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.55;
+  font:
+    400 13px/1.55 "Segoe UI",
+    sans-serif;
+  color: var(--muted, #a4a4ae);
+}
+.admin-ui .work .work-stats > div {
+  position: relative;
+  overflow-wrap: anywhere;
+}
+.admin-ui .work .stat-target {
+  position: absolute;
+  inset: 0;
+  background: none;
+  border: 0;
+  border-radius: 16px;
+}
+.cv-section,
+.cv-panel-title,
+.cv-actions,
+.cv-rank,
+.cv-identity,
+.cv-tags {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cv-section,
+.cv-panel-title {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.admin-ui .work .cv-section h2,
+.admin-ui .work .cv-panel-title h2 {
+  margin: 0;
+}
+.admin-ui .work .cv-period button {
+  text-transform: capitalize;
+}
+.cv-comparison {
+  font-size: 14px;
+  color: var(--muted, #babac5);
+  margin-bottom: 16px;
+}
+.cv-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+.cv-pair section,
+.cv-records,
+.cv-empty {
+  background: var(--surface, #151517);
+  border: 1px solid var(--line, #303034);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.cv-pair section,
+.cv-empty {
+  padding: 20px;
+}
+.admin-ui .work .cv-pair h2 {
+  margin: 0 0 5px;
+}
+.cv-rank,
+.admin-ui .work a.cv-rank {
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line, #2b2b30);
+  border-radius: 0;
+  background: none;
+  color: var(--ink, #e4e4e8);
+  font-size: 14px;
+  font-weight: 500;
+}
+.cv-rank b {
+  color: var(--accent-text, #ff8529);
+}
+.cv-rank strong {
+  margin-left: auto;
+}
+.admin-ui .work a.cv-rank:hover {
+  color: var(--accent-text, #ff8529);
+}
+.cv-records table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+.cv-records th,
+.cv-records td {
+  padding: 15px 12px;
+  border-bottom: 1px solid var(--line, #2a2a2e);
+  vertical-align: middle;
+}
+.cv-records th {
+  color: var(--muted, #aaaab5);
+  font: 600 11px "Segoe UI";
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  background: var(--surface, #1d1d20);
+}
+.cv-records th:first-child,
+.cv-records td:first-child {
+  padding-left: 20px;
+}
+.cv-records :is(th, td):last-child {
+  text-align: right;
+  padding-right: 20px;
+}
+.cv-records td:first-child {
+  min-width: 160px;
+  max-width: 370px;
+}
+.cv-records tbody tr:hover {
+  background: var(--surface, #1c1c20);
+}
+.cv-actions {
+  gap: 6px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.cv-identity > div {
+  min-width: 0;
+}
+.cv-identity input {
+  flex: none;
+}
+.admin-ui .work .cv-photo {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 12px;
+  object-fit: contain;
+  background: var(--page, #0c0c0e);
+  color: var(--muted, #898994);
+}
+.admin-ui .work .cv-gallery .cv-photo {
+  width: 100%;
+  height: 235px;
+  margin-bottom: 10px;
+}
+.admin-ui .work .cv-records :is(button, a) {
+  font-size: 13px;
+  white-space: nowrap;
+  padding: 8px 10px;
+}
+.cv-stock {
+  color: var(--success, #69e6ac);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.cv-stock[data-low="true"] {
+  color: var(--accent-text, #ffba5b);
+}
+.cv-stock[data-empty="true"],
+.admin-badge[data-value="disabled"] {
+  color: var(--danger, #ff808a);
+}
+.cv-tags {
+  flex-wrap: wrap;
+}
+.cv-tags > * {
+  padding: 9px 13px;
+  background: var(--soft, #202023);
+  border: 1px solid var(--line, #333338);
+  border-radius: 10px;
+}
+.cv-timeline {
+  list-style: none;
+  border-left: 2px solid #77390f;
+  padding-left: 17px;
+  margin: 15px 8px;
+}
+.cv-timeline li {
+  position: relative;
+  padding: 6px 0;
+}
+.cv-timeline li:before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 13px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff7815;
+}
+.work .cv-pager {
+  justify-content: center;
+  font-size: 13px;
+}
+.cv-panel,
+.cv-question {
+  color: var(--ink, white);
+  background: var(--surface, #161618);
+  padding: 0;
+  border: 1px solid var(--line, #38383d);
+  border-radius: 20px;
+  margin: auto;
+  width: min(530px, 94vw);
+  max-height: 92dvh;
+  box-shadow: 0 20px 90px #0009;
+  overscroll-behavior: contain;
+}
+.cv-panel-title {
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line, #313135);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface, #161618);
+}
+.cv-panel-content {
+  padding: 22px;
+}
+.cv-panel.cv-drawer {
+  margin: 0 0 0 auto;
+  border-radius: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(620px, 100vw);
+}
+.cv-panel::backdrop,
+.cv-question::backdrop {
+  background: #000b;
+  backdrop-filter: blur(4px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.cv-question {
+  padding: 26px;
+  width: min(405px, 94vw);
+}
+.cv-question h2 {
+  font: 600 20px/1.4 "Segoe UI";
+  margin: 0 0 24px;
+  transform: none;
+  text-transform: none;
+}
+.cv-question button {
+  padding: 11px 18px;
+  margin-right: 8px;
+  font-weight: 600;
+}
+.cv-question button:last-child {
+  background: #ff7815;
+  color: black;
+}
+.admin-ui .work .cv-panel form {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.admin-ui .work .cv-panel .seller-product-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.admin-ui .work .seller-product-form fieldset {
+  grid-column: 1/-1;
+  border: 1px solid var(--line, #36363a);
+  padding: 16px;
+  border-radius: 12px;
+}
+.admin-ui .work .seller-product-form legend {
+  color: var(--accent-text, #ff913e);
+}
+.admin-ui .work .cv-filter-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+}
+.cv-skeleton div {
+  height: 72px;
+  margin: 12px 0;
+  border-radius: 14px;
+  background: linear-gradient(110deg, var(--surface, #161618), var(--soft, #26262a), var(--surface, #161618));
+  background-size: 200%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cv-skeleton div {
+    animation: cvload 1.4s linear infinite;
+  }
+  @keyframes cvload {
+    to {
+      background-position: -200%;
+    }
+  }
+}
+@container (max-width:870px) {
+  .cv-records table,
+  .cv-records tbody {
+    display: block;
+  }
+  .cv-records thead {
+    position: absolute;
+    clip-path: inset(100%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .cv-records tbody tr {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+    padding: 16px;
+    border-bottom: 1px solid var(--line, #303033);
+  }
+  .cv-records tr td,
+  .cv-records tr td:first-child,
+  .cv-records tr td:last-child {
+    padding: 0;
+    border: none;
+    max-width: 100%;
+  }
+  .cv-records tr td:first-child {
+    width: 100%;
+  }
+  .cv-records td:last-child {
+    margin-left: auto;
+  }
+  .cv-records .cv-actions {
+    justify-content: flex-start;
+  }
+}
+@container (max-width:650px) {
+  .cv-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .admin-ui .work .cv-panel .seller-product-form {
+    grid-template-columns: 1fr;
+  }
+  .cv-section {
+    gap: 2px;
+  }
+  .admin-ui .work .cv-period button:not(.dash-hit) {
+    padding: 8px 10px;
+  }
+  .cv-panel-content {
+    padding: 16px;
+  }
+  .cv-rank {
+    flex-wrap: wrap;
+  }
+}
+.cv-compact .admin-ui .work :is(td, th, .work-card) {
+  padding-block: 8px;
+}
+.cv-compact .admin-ui .work .work-stats > div {
+  padding: 10px;
+}
+.cv-compact .admin-ui .work .cv-records .cv-photo {
+  height: 48px;
+  width: 48px;
+}
+
+.admin-ui .work .account-heading {
+  min-height: 160px;
+  background:
+    linear-gradient(100deg, #130f0bee, #23130888),
+    url(/tour/-24.webp) center 60% / cover;
+}
+.admin-ui .work form > h2 {
+  width: 100%;
+  margin: 0;
+}
+.admin-ui .work a.cv-store-link {
+  display: inline-block;
+  color: var(--accent-text, #ff902f);
+  background: none;
+  padding: 6px 0;
+  border: none;
+  font-size: 13px;
+}
+.admin-ui .work button.cv-logo:not(.dash-hit) {
+  background: #302219;
+  color: #ff953e;
+  padding: 0;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  overflow: hidden;
+}
+.admin-ui .work .cv-logo .cv-photo {
+  width: 100%;
+  height: 100%;
+}
+.admin-ui .work .catalog-table .catalog-count .cv-variants {
+  color: var(--accent-text, #ff933c);
+  width: auto;
+  height: auto;
+  text-align: left;
+}
+.cv-records {
+  margin-top: 15px;
+}
+.admin-ui .work .cv-records small {
+  display: block;
+}
+.admin-ui .work .cv-records .admin-amount {
+  white-space: nowrap;
+}
+.cv-panel-content form > label:has(textarea) {
+  width: 100%;
+}
+.cv-panel-content .cv-stock {
+  display: block;
+}
+.admin-ui .work button.cv-logo img.cv-photo {
+  background: white;
+  padding: 3px;
+  object-fit: contain;
+}
+@media (min-width: 1150px) {
+  .cv-records .cv-actions:has(.danger) {
+    flex-wrap: nowrap;
+  }
+}
+
+.cv-product-name strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.cv-product-name > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+  color: var(--muted, #b5b5bf);
+  font-size: 13px;
+}
+.cv-product-name span {
+  background: var(--warm, #382517);
+  color: var(--accent-text, #ffa65c);
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 600;
+}

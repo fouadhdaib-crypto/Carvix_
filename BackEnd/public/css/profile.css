@@ -1,0 +1,24 @@
+.profile-api-state{margin-block-end:18px;padding:14px 16px;border:1px solid #d9e1ec;border-radius:9px;background:#fff;color:#34435c}
+.profile-api-error{border-color:#f0b9bd;background:#fff5f5;color:#9a2530}
+.profile-api-state[hidden],.profile-api-content[hidden],.profile-api-image[hidden],.profile-login-link[hidden]{display:none!important}
+.profile-api-state button,.profile-login-link{min-height:42px;display:inline-flex;align-items:center;justify-content:center;margin-inline-start:10px;padding:8px 14px;border:1px solid #d9e1ec;border-radius:7px;background:#fff;color:#0a1733;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.profile-api-state button:hover,.profile-login-link:hover{border-color:#f97316;color:#b84a0d}
+.profile-photo-row{display:flex;align-items:center;gap:18px;padding:18px 22px;border-block-end:1px solid #e8edf3}
+.profile-photo-avatar{width:88px;height:88px;flex:0 0 88px;display:grid;place-items:center;overflow:hidden;border:3px solid #fff1e6;border-radius:50%;background:#0a1733;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:38px;font-weight:700}
+.profile-photo-avatar img{width:100%;height:100%;object-fit:cover}
+.profile-photo-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.profile-photo-controls input[type=file]{max-width:100%;min-height:42px;font:inherit}
+.profile-photo-help,.profile-api-feedback{display:block;margin-block-start:6px;color:#64748b;font-size:13px}
+.profile-api-feedback.is-error{color:#a62b35}
+.profile-api-field-error{min-height:1.2em;color:#a62b35;font-size:12px}
+.profile-api-field[aria-invalid=true]{border-color:#c84646!important;box-shadow:0 0 0 3px #c846461c!important}
+.profile-api-submit:disabled{cursor:not-allowed;opacity:.55}
+.profile-api-content{margin-block-start:16px}
+.shop-form-gap{margin-block-start:18px}
+.profile-api-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px}
+.profile-api-content .admin-account-actions{align-items:center;gap:12px}
+.shop-pagination button{min-width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--shop-line);border-radius:5px;background:#fff;color:var(--shop-ink);font:inherit;cursor:pointer}
+.shop-pagination button:disabled{cursor:not-allowed;opacity:.5}
+.shop-pagination button[aria-current=page]{border-color:var(--shop-ink);background:var(--shop-ink);color:#fff}
+[data-orders-no-results]{margin-block:18px;color:#68758a}
+@media(max-width:560px){.profile-photo-row{align-items:flex-start;flex-direction:column}.profile-photo-controls{align-items:flex-start;flex-direction:column}.profile-api-state button,.profile-login-link{margin:10px 8px 0 0}}

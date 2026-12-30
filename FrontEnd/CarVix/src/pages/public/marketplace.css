@@ -1,0 +1,314 @@
+#parts.marketplace {
+  padding: clamp(100px, 9vw, 176px) max(6vw, (100vw - 1480px)/2) 0;
+  background:
+    radial-gradient(ellipse at 0 12%, #27160d66, transparent 38%), var(--page, #0a0a0b);
+}
+.marketplace h2 {
+  margin: 0.35em 0 0 0.08em;
+  font-size: clamp(38px, 4vw, 76px);
+  line-height: 1.07;
+}
+.marketplace small {
+  font-size: clamp(11px, 0.87vw, 15px);
+}
+.market-intro,
+.market-guide {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 6vw;
+}
+.market-intro h2 {
+  font-size: clamp(52px, 6vw, 110px);
+}
+.marketplace p {
+  font-size: clamp(16px, 1.23vw, 21px);
+  color: var(--muted, #bcbcc0);
+  line-height: 1.6;
+  margin: 0 0 1.3em;
+}
+.market-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface, #171718);
+  border: 1px solid var(--line, #39393c);
+  border-radius: 12px;
+  padding: 7px 7px 7px 18px;
+}
+.market-search:focus-within {
+  border-color: var(--orange);
+}
+.market-search > svg {
+  color: var(--muted, #999);
+  flex: none;
+  width: 20px;
+}
+.market-search input {
+  padding: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: clamp(14px, 1.05vw, 18px);
+  background: none;
+  border: none;
+  outline: none;
+}
+.market-search button {
+  background: var(--orange);
+  color: black;
+  padding: 12px;
+  border-radius: 7px;
+}
+.market-guide {
+  margin: clamp(48px, 5vw, 100px) 0 7vw;
+  align-items: stretch;
+}
+.market-scene {
+  position: relative;
+  min-height: 350px;
+  overflow: hidden;
+  border: 1px solid #343436;
+  border-radius: 18px;
+  background: #101011;
+}
+.market-scene img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  inset: 0;
+  mask-image: linear-gradient(transparent, black 23%, black 78%, transparent);
+}
+.market-scene span {
+  position: absolute;
+  left: 5%;
+  bottom: 6%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: bold 12px Arial;
+  letter-spacing: 2px;
+}
+.market-scene i {
+  width: 56px;
+  height: 2px;
+  background: var(--orange);
+}
+.market-steps {
+  align-self: center;
+  padding: 1.2vw 0;
+}
+.market-steps small {
+  display: block;
+  margin-bottom: 16px;
+}
+.market-step {
+  border-bottom: 1px solid var(--line, #373739);
+}
+.market-step button {
+  width: 100%;
+  font-size: clamp(21px, 1.9vw, 36px);
+  font-weight: 700;
+  padding: 0.78em 0;
+  gap: 0;
+  color: var(--muted, #aaa);
+}
+.market-step button[aria-expanded="true"],
+.market-step button:hover {
+  color: var(--ink, white);
+}
+.market-step button span {
+  font: 600 13px Arial;
+  width: 44px;
+  text-align: left;
+}
+.market-step button[aria-expanded="true"] span,
+.market-step button[aria-expanded="true"] b,
+.market-step a {
+  color: var(--accent-text, var(--orange));
+}
+.market-step b {
+  margin-left: auto;
+  font-weight: 400;
+}
+.market-step > div {
+  padding: 0 20px 24px 44px;
+}
+.market-step p {
+  font-size: clamp(15px, 1.1vw, 19px);
+  margin-bottom: 14px;
+}
+.market-step a {
+  font-size: clamp(15px, 1.05vw, 18px);
+  font-weight: bold;
+}
+.market-step a:hover {
+  color: var(--ink, white);
+}
+.market-parts {
+  border-top: 1px solid var(--line, #303033);
+  padding: 5vw 0;
+}
+.market-heading,
+.market-end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.market-heading {
+  margin-bottom: 32px;
+}
+
+.market-makes {
+  margin-top: 4vw;
+  padding: 28px 0;
+  border-block: 1px solid var(--line, #303033);
+}
+.market-brands,
+.market-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+.market-brands a,
+.market-categories a {
+  background: var(--surface, #151516);
+  border: 1px solid var(--line, #303032);
+  border-radius: 9px;
+  padding: 14px;
+  font-size: clamp(14px, 1.08vw, 18px);
+  font-weight: bold;
+}
+.market-brands a {
+  justify-content: space-between;
+  flex: 1 1 auto;
+  white-space: nowrap;
+}
+.market-brands svg,
+.market-heading svg {
+  color: var(--accent-text, var(--orange));
+}
+.market-categories {
+  margin: 0 0 24px;
+}
+.market-categories a {
+  padding: 10px 15px;
+  border-radius: 30px;
+}
+.market-products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.market-products a {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface, #141415);
+  border: 1px solid var(--line, #303032);
+  gap: 0;
+}
+.market-products img {
+  width: 100%;
+  aspect-ratio: 1.1;
+  object-fit: cover;
+}
+.market-products a > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+  gap: 12px;
+}
+.market-products small {
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.market-products h3 {
+  font: bold clamp(16px, 1.3vw, 22px)/1.3 Arial;
+}
+.market-products strong {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  align-items: center;
+}
+.market-products a:hover,
+.market-brands a:hover,
+.market-categories a:hover {
+  border-color: var(--orange);
+}
+.market-end {
+  padding: 4vw 0;
+  border-top: 1px solid var(--line, #303033);
+}
+.market-end h2 {
+  margin: 0 0 0 0.08em;
+}
+.market-end .cta {
+  font-size: clamp(16px, 1.2vw, 22px);
+}
+@media (max-width: 850px) {
+  .market-intro,
+  .market-guide {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .market-guide {
+    margin: 35px 0 48px;
+  }
+  .market-scene {
+    min-height: 0;
+    aspect-ratio: 1.8;
+  }
+  .market-scene span {
+    font-size: 10px;
+  }
+  .market-parts,
+  .market-end {
+    padding: 38px 0;
+  }
+  .market-makes {
+    margin-top: 32px;
+  }
+  .market-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .market-products a > div {
+    padding: 12px;
+  }
+  .market-products strong {
+    font-size: 14px;
+  }
+  .market-brands,
+  .market-categories {
+    gap: 8px;
+  }
+  .market-step > div {
+    padding-left: 32px;
+    padding-right: 0;
+  }
+  .market-step button span {
+    width: 32px;
+  }
+  .market-search {
+    padding-left: 10px;
+    gap: 7px;
+  }
+  .market-search button {
+    padding: 9px;
+  }
+  .market-search input {
+    font-size: 16px;
+  }
+  .market-search input::placeholder {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,195 @@
+.part-details {
+  max-width: 1140px;
+  margin: auto;
+  overflow-wrap: anywhere;
+}
+.part-overview {
+  margin: 24px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(20px, 4vw, 56px);
+  align-items: center;
+}
+.part-preview {
+  display: grid;
+  place-items: center;
+  background: var(--surface, #141416);
+  border-radius: 18px;
+  border: 1px solid var(--line, #303034);
+  overflow: hidden;
+  aspect-ratio: 1;
+  width: 100%;
+}
+.part-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.part-overview small {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.part-overview h1 {
+  font: 700 clamp(26px, 3vw, 42px)/1.12 Arial;
+  transform: none;
+  text-transform: none;
+  margin: 12px 0;
+}
+.part-overview strong {
+  font-size: 26px;
+  color: var(--accent-text, var(--orange));
+}
+.part-overview dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px 20px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line, #333);
+}
+.part-overview dt,
+.part-navigation span {
+  color: var(--muted, #aaa);
+}
+.part-overview dd {
+  margin: 0;
+  text-align: right;
+}
+.part-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line, #333);
+  padding: 20px 0;
+}
+.part-navigation a {
+  color: var(--accent-text, var(--orange));
+}
+@media (max-width: 760px) {
+  .part-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .part-overview dl {
+    font-size: 14px;
+  }
+}
+
+.cv main:has(> .part-details) {
+  padding-block: 12px;
+}
+.part-details:has(.part-navigation) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+.part-details .part-navigation {
+  grid-area: 1 / 2;
+  gap: 16px;
+  border: 0;
+  padding: 0;
+}
+.part-details .part-overview {
+  grid-column: 1 / -1;
+  margin: 12px 0 0;
+  gap: clamp(12px, 3vw, 42px);
+}
+.part-details .part-preview {
+  width: min(100%, clamp(260px, 100dvh - 212px, 540px));
+  justify-self: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+.part-details .part-overview h1 {
+  font-size: clamp(22px, min(2.4vw, 4.5dvh), 36px);
+  margin: 5px 0;
+}
+.part-overview p {
+  margin: 8px 0 12px;
+  line-height: 1.4;
+}
+.part-overview dl {
+  gap: 5px 12px;
+  margin: 12px 0 0;
+  padding: 10px 0;
+}
+.part-overview details {
+  padding: 8px 0;
+}
+.cv:has(.part-details) footer {
+  padding-block: 12px;
+}
+@media (max-height: 700px) {
+  .part-details {
+    font-size: 14px;
+  }
+  .part-overview strong {
+    font-size: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .part-details:has(.part-navigation) {
+    display: block;
+  }
+  .part-details .part-preview {
+    width: min(100%, 28dvh);
+  }
+  .part-details .part-navigation {
+    margin: 12px 0;
+  }
+}
+@media (max-width: 760px) {
+  .part-details {
+    font-size: 14px;
+  }
+  .part-details .part-preview {
+    width: min(100%, 23dvh);
+  }
+  .part-overview strong {
+    font-size: 22px;
+  }
+}
+
+.part-details .part-navigation {
+  position: relative;
+  gap: 12px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.part-navigation b { color: var(--ink, white); }
+.part-navigation :is(a, button) {
+  width: 36px;
+  height: 36px;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--line, #414146);
+  background: var(--surface, #171719);
+  color: var(--ink, white);
+}
+.part-navigation button:disabled { opacity: .35; cursor: default; }
+.part-navigation a:is(:hover, :focus-visible) {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #111;
+}
+.part-hover {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(290px, 85vw);
+  padding: 12px;
+  background: var(--surface, #19191b);
+  border: 1px solid var(--line, #39393e);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px #0003;
+  pointer-events: none;
+}
+.part-hover img {width: 68px; height: 68px; object-fit: contain; border-radius: 9px;}
+.part-hover strong {display: block; color: var(--accent-text, var(--orange));}
+@media (max-width: 760px) {
+  .part-hover {top: auto; bottom: calc(100% + 8px);}
+}
+@media (min-width: 761px) {
+  .cv main:has(> .part-details .part-navigation) {padding-block: 6px;}
+}

@@ -1,0 +1,6 @@
+@extends('layouts.shop')
+@section('title','About CARVIX')
+@section('content')
+{{-- SAMPLE BRAND COPY: replace with approved company description and contact details. --}}
+<section class="shop-hero"><div><span class="eyebrow"><i></i> ABOUT CARVIX</span><h1>The right part.<br><em>Every time.</em></h1><p>CARVIX is building a clearer way to discover auto parts, review vehicle compatibility and connect with independent sellers.</p><a class="button button--orange" href="{{ route('shop.search') }}">Explore the catalog ↗</a></div><div class="shop-hero-visual"><img src="{{ asset('images/carvix-engine.jpg') }}" alt="CARVIX automotive parts marketplace"></div></section><section class="shop-grid shop-grid-3 shop-mt-22"><article class="shop-panel"><h2>Fitment first</h2><p>Clear compatibility states help shoppers understand what is known about a part.</p></article><article class="shop-panel"><h2>Seller-led listings</h2><p>Independent automotive specialists share products and inventory.</p></article><article class="shop-panel"><h2>More confidence</h2><p>Parts, seller details and order updates are brought together in one place.</p></article></section><x-shop.alert type="warning">Sample company description. Replace with verified business details before launch.</x-shop.alert>
+@endsection

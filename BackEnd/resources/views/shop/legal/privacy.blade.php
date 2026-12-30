@@ -1,0 +1,7 @@
+@extends('layouts.shop')
+@section('title','Privacy policy')
+@section('content')
+{{-- SAMPLE LEGAL COPY: replace with reviewed privacy disclosures before launch. --}}
+@php $sections=[['Information you provide','A production service may collect account, vehicle, saved address, order and support details that you choose to provide. This prototype does not submit or store any of those form examples.'],['How information is used','Sample purposes include fulfilling orders, showing saved vehicle compatibility, account security and support. The final policy must describe actual systems and vendors.'],['Sharing','Order details may be shared with the seller and delivery provider to fulfill an order. Describe actual processors and retention practices before launch.'],['Your choices','Customers should be able to review account information, notification preferences and applicable privacy rights through supported channels.'],['Contact','Privacy questions: support@carvix.example (sample contact).']]; @endphp
+<x-shop.breadcrumb :items="['Privacy policy'=>null]"/><x-shop.page-header eyebrow="YOUR INFORMATION" title="Privacy policy" text="Sample policy copy · Last updated 11 December 2026."/><article class="shop-panel shop-legal-copy"><x-shop.alert type="warning">Placeholder privacy copy only. Replace after confirming actual data collection, processors, retention and legal requirements.</x-shop.alert>@foreach($sections as $section)<h2>{{ $section[0] }}</h2><p>{{ $section[1] }}</p>@endforeach</article>
+@endsection

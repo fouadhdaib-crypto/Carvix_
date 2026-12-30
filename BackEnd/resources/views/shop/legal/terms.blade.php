@@ -1,0 +1,7 @@
+@extends('layouts.shop')
+@section('title','Terms of Service')
+@section('content')
+{{-- SAMPLE LEGAL COPY: replace with counsel-approved CARVIX terms before launch. --}}
+@php $sections=[['Using the marketplace','CARVIX helps customers discover parts offered by independent sellers. Sample terms do not create a binding agreement.'],['Listings and fitment','Product information is supplied by sellers and catalog data. Customers should compare part numbers and compatibility notes before purchasing. A compatibility label is not a substitute for checking vehicle details.'],['Orders and payment','Order confirmation, prices, delivery estimates and payment statuses shown in this prototype are examples only. Actual purchase terms must be provided by the production backend.'],['Seller responsibilities','Sellers are responsible for accurate descriptions, stock availability, fulfillment and applicable return obligations.'],['Contact','For questions, contact support@carvix.example. Replace this sample address before public use.']]; @endphp
+<x-shop.breadcrumb :items="['Terms of Service'=>null]"/><x-shop.page-header eyebrow="LEGAL INFORMATION" title="Terms of Service" text="Sample policy copy · Last updated 11 December 2026."/><article class="shop-panel shop-legal-copy"><x-shop.alert type="warning">This is placeholder legal text for visual review. Obtain and publish approved terms before launch.</x-shop.alert>@foreach($sections as $section)<h2>{{ $section[0] }}</h2><p>{{ $section[1] }}</p>@endforeach</article>
+@endsection

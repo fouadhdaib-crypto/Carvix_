@@ -1,0 +1,2 @@
+@props(['eyebrow' => null, 'title', 'text' => null, 'action' => null, 'href' => null])
+<header class="shop-page-head">@if($eyebrow)<span class="eyebrow eyebrow--orange">{{ $eyebrow }}</span>@endif<div class="shop-page-head-row"><div><h1>{{ $title }}</h1>@if($text)<p>{{ $text }}</p>@endif</div>@if($action && $href)<a class="button button--orange" href="{{ $href }}">{{ $action }} <span aria-hidden="true">↗</span></a>@endif</div></header>

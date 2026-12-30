@@ -1,0 +1,172 @@
+#admin-sidebar,
+#seller-sidebar {
+  scrollbar-color: var(--accent-text, #ff7815) #151517;
+  scrollbar-width: thin;
+}
+.seller-table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  table-layout: fixed;
+  font-size: 14px;
+}
+.seller-table th,
+.seller-table td {
+  padding: 14px 10px;
+  border-top: 1px solid var(--line, #2a2a2f);
+  vertical-align: middle;
+}
+.seller-table th {
+  background: var(--surface, #101012);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 11px;
+  color: var(--muted, #aaaab4);
+}
+.seller-table :is(td, th):first-child {
+  padding-left: 20px;
+}
+.seller-table th:nth-child(2) {
+  width: 125px;
+}
+.seller-table th:nth-child(3) {
+  width: 110px;
+}
+.seller-table th:nth-child(4) {
+  width: 186px;
+}
+.seller-table th:last-child {
+  width: 118px;
+  text-align: center;
+}
+.seller-table tbody tr:hover {
+  background: var(--surface, #1e1e22);
+}
+.seller-table td strong,
+.manager-dialog strong,
+.manager-dialog > div,
+.seller-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.seller-actions {
+  justify-content: center;
+  gap: 7px;
+}
+.admin-ui .work .seller-actions button:not(.dash-hit),
+.admin-ui .work .manager-dialog button:not(.dash-hit) {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 36px;
+  height: 36px;
+}
+.admin-ui .work .seller-table .admin-badge + button:not(.dash-hit) {
+  display: block;
+  padding: 4px 8px;
+  margin-top: 6px;
+  font-size: 12px;
+}
+.manager-dialog {
+  margin: auto;
+  padding: 24px;
+  border: 1px solid var(--line, #39393e);
+  background: var(--surface, #171719);
+  color: var(--ink, white);
+  border-radius: 18px;
+  width: min(410px, 92vw);
+  overflow-wrap: anywhere;
+}
+.manager-dialog::backdrop {
+  background: #000b;
+  backdrop-filter: blur(5px);
+}
+.manager-dialog > div {
+  justify-content: space-between;
+}
+.admin-ui .work .manager-dialog h2 {
+  margin: 0;
+}
+.manager-dialog strong {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line, #333);
+}
+.manager-dialog dt,
+.admin-ui .manager-dialog small {
+  font-size: 13px;
+  letter-spacing: normal;
+  color: var(--muted, #aaaab2);
+}
+.manager-dialog dd {
+  margin: 3px 0 16px;
+}
+@container (max-width:780px) {
+  .seller-table thead {
+    position: absolute;
+    clip-path: inset(100%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .seller-table table,
+  .seller-table tbody {
+    display: block;
+  }
+  .seller-table tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px;
+    border-top: 1px solid var(--line, #303033);
+    align-items: center;
+  }
+  .seller-table tr td,
+  .seller-table tr td:first-child {
+    padding: 0;
+    border: 0;
+  }
+  .seller-table td:first-child {
+    width: 100%;
+  }
+  .seller-table td:nth-child(4) {
+    flex-basis: calc(100% - 90px);
+  }
+  .seller-table td:last-child {
+    margin-left: auto;
+  }
+  .seller-table td:first-child strong {
+    font-size: 15px;
+  }
+}
+@container (max-width:340px) {
+  .seller-table td:last-child {
+    margin: 0;
+  }
+  .seller-table td:nth-child(4) {
+    flex-basis: auto;
+  }
+}
+
+.admin-ui .work .seller-table button.cv-logo:not(.dash-hit) {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #86471f;
+  background: linear-gradient(145deg, #482a18, #241914);
+  color: #ffab60;
+  font: 700 14px/1 "Segoe UI", sans-serif;
+  letter-spacing: 0.02em;
+  text-align: center;
+  transition: border-color 160ms, box-shadow 160ms;
+}
+.admin-ui .work .seller-table button.cv-logo img.cv-photo {
+  border-radius: 50%;
+  padding: 5px;
+}
+.admin-ui .work .seller-table button.cv-logo:is(:hover, :focus-visible) {
+  border-color: #ff7815;
+  box-shadow: 0 0 0 3px #ff781526;
+}

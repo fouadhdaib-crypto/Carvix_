@@ -1,0 +1,103 @@
+.auth .auth-panel {
+  background:
+    radial-gradient(ellipse at top right, #ff690a0b, transparent 52%),
+    var(--page);
+}
+.auth .auth-panel > div {
+  gap: 18px;
+}
+.auth .auth-panel .logo {
+  width: min(57%, 205px);
+}
+.auth .auth-panel h1 {
+  font: 400 clamp(34px, 3.2vw, 52px)/1.16 var(--display);
+  text-transform: uppercase;
+  letter-spacing: 0;
+  transform: skewX(-7deg);
+  margin-left: 4px;
+}
+.auth .auth-input {
+  border-color: var(--muted);
+  border-radius: 8px;
+}
+.auth .auth-input:focus-within {
+  border-color: var(--accent-text);
+}
+.auth .auth-input input:focus-visible {
+  outline: none;
+}
+.auth .auth-panel form {
+  gap: 18px;
+  font-size: 15px;
+}
+.auth .auth-submit {
+  min-height: 50px;
+  font-size: 16px;
+}
+.auth form [role="status"],
+.auth form [role="alert"] {
+  position: static;
+  margin: 0;
+  font-size: 14px;
+}
+.auth form :is([role="status"], [role="alert"]):empty {
+  display: none;
+}
+.auth .auth-panel p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+.auth:has(form [role="alert"]) .auth-panel h1 {
+  font: 750 34px/1.2 Arial;
+  transform: none;
+  text-transform: none;
+  margin: 0;
+}
+.auth:has(form [role="alert"]) .auth-car {
+  filter: grayscale(0.78);
+}
+@media (min-width: 851px) {
+  .auth .auth-scene {
+    color: #fff;
+    background:
+      radial-gradient(ellipse at 80% 65%, #592610, transparent 50%), #08090a;
+  }
+  .auth-scene::before,
+  .cv .shop-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(#ffffff0c 1px, transparent 1px),
+      linear-gradient(90deg, #ffffff0c 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: linear-gradient(120deg, transparent, #000 55%, transparent);
+  }
+  .auth .auth-slogan {
+    font-size: min(5.7vw, 9vh);
+    top: 16%;
+    color: white;
+    text-shadow: 0 4px 24px #000;
+  }
+  .auth .auth-slogan em {
+    color: var(--orange);
+  }
+  .auth .auth-car {
+    top: 66%;
+    width: 109%;
+    max-width: none;
+  }
+}
+@media (max-width: 850px) {
+  .auth .auth-scene a {
+    color: var(--ink);
+  }
+  .auth .auth-panel {
+    padding: 32px 6vw;
+  }
+  .auth .auth-row {
+    font-size: 14px;
+  }
+}

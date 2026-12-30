@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.sql
+*.log
+*.pem
+*.key
+BackEnd/Carvix_DB
+BackEnd/public/storage*
+node_modules/
+vendor/
+dist/

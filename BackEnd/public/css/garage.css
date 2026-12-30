@@ -1,0 +1,41 @@
+.garage-page,.garage-form-page{min-width:0}
+.garage-page>.shop-alert{margin-block:18px}
+.garage-grid{align-items:start;margin-block-start:18px}
+.garage-card{min-width:0;padding:clamp(20px,2.2vw,28px)}
+.garage-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.garage-card-title{margin:6px 0;font-family:var(--display);font-size:clamp(28px,3vw,36px);line-height:1;text-transform:uppercase;overflow-wrap:anywhere}
+.garage-card-specs{margin:8px 0 14px;color:var(--shop-muted);font-size:15px}
+.garage-card .shop-alert{margin-block:14px}
+.garage-card .compat-badge{margin-block:4px}
+.garage-card-note{margin:10px 0 0;color:var(--shop-muted);font-size:14px;line-height:1.55}
+.garage-state,.garage-form-state{display:flex;align-items:center;gap:12px;margin-block:16px;padding:14px 16px;border:1px solid var(--shop-line);border-radius:8px;background:#fff;color:var(--shop-muted)}
+.garage-state[hidden],.garage-form-state[hidden],.garage-grid[hidden],.garage-empty[hidden],[data-car-form-content][hidden]{display:none!important}
+.garage-state--error,.garage-form-state--error,.garage-form-message{border-color:#efb8bc;background:#fff4f4;color:#922b33}
+.garage-state button,.garage-form-state button{margin-inline-start:auto}
+.garage-empty{display:grid;justify-items:center;gap:8px;margin-block-start:18px;padding:clamp(28px,5vw,52px);text-align:center}
+.garage-empty h2,.garage-explainer h2{margin:4px 0;font-family:var(--display);font-size:clamp(28px,3vw,36px);line-height:1.05;text-transform:uppercase}
+.garage-empty p{max-width:460px;margin:0 0 8px;color:var(--shop-muted)}
+.garage-create-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(270px,.65fr);align-items:start;gap:18px;max-width:1280px;margin-inline:auto}
+.garage-create-form{min-width:0;padding:clamp(20px,2.5vw,32px)}
+.garage-form-heading{margin-block-end:20px}
+.garage-form-heading h2{margin:5px 0;font-family:var(--display);font-size:clamp(27px,3vw,34px);line-height:1;text-transform:uppercase}
+.garage-form-heading p{margin:0;color:var(--shop-muted);line-height:1.55}
+.garage-fields{align-items:start;gap:18px 16px}
+.garage-fields .shop-field{min-width:0;font-size:14px}
+.garage-fields select,.garage-fields input{width:100%;min-width:0;min-height:50px;font-size:16px}
+.garage-fields select:disabled{background:#f2f5f9;color:#8792a4;cursor:not-allowed}
+.garage-field-error{min-height:0;color:#a62b35;font-size:12px;font-weight:600}
+.garage-field-error:not(:empty){min-height:1.2em}
+.garage-optional{margin-inline-start:5px;color:var(--shop-muted);font-size:12px;font-weight:400}
+.garage-active-choice{padding-block-start:4px}
+.garage-form-actions{justify-content:flex-start;align-items:center;flex-wrap:wrap;margin-block-start:20px}
+.garage-form-actions .button,.garage-form-actions .shop-quiet-button{min-height:46px}
+.garage-form-feedback{flex:1 1 100%;color:#12633e;font-size:14px}
+.garage-form-feedback.is-error{color:#a62b35}
+.garage-explainer{position:sticky;inset-block-start:18px;padding:clamp(20px,2vw,28px)}
+.garage-explainer>p{color:var(--shop-muted);line-height:1.65}
+.garage-explainer-note{margin-block:20px;padding:16px;border:1px solid #f3d18e;border-radius:8px;background:#fff8ea}
+.garage-explainer-note p{margin:10px 0 0;color:#785109;line-height:1.55}
+.garage-small-note{padding-block-start:14px;border-block-start:1px solid var(--shop-line);font-size:13px}
+@media(max-width:980px){.garage-create-layout{grid-template-columns:minmax(0,1fr) minmax(240px,.7fr)}.garage-explainer{position:static}}
+@media(max-width:760px){.garage-create-layout{grid-template-columns:minmax(0,1fr)}.garage-grid{grid-template-columns:minmax(0,1fr)}.garage-fields{grid-template-columns:minmax(0,1fr);gap:14px}.garage-fields .shop-field--full{grid-column:auto}.garage-form-state,.garage-state{align-items:flex-start;flex-wrap:wrap}.garage-state button,.garage-form-state button{margin-inline-start:0}.garage-form-actions{gap:8px}.garage-form-actions .button,.garage-form-actions .shop-quiet-button{flex:1 1 140px}.garage-explainer{order:2}}

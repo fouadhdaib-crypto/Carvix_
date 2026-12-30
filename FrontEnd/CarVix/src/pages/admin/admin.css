@@ -1,0 +1,224 @@
+.admin-shell {
+  --sidebar-bg: #0c0c0e;
+  display: grid;
+  --sidebar-width: clamp(256px, 22vw, 316px);
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 100dvh;
+  background: var(--page, #080808);
+  font:
+    16px/1.45 "Segoe UI",
+    Arial,
+    sans-serif;
+  color: var(--ink, #fafafa);
+}
+.admin-shell .logo {
+  width: 172px;
+}
+:is(#admin-sidebar, #seller-sidebar) {
+  background: var(--sidebar-bg);
+  height: 100dvh;
+  position: sticky;
+  top: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 30px 0 18px;
+  color: var(--muted, #ccc);
+}
+:is(#admin-sidebar, #seller-sidebar) .logo {
+  margin: 0 20px;
+}
+:is(#admin-sidebar, #seller-sidebar) strong {
+  display: block;
+  color: var(--muted, #aaaab0);
+  text-transform: uppercase;
+  font-size: 0.91rem;
+  letter-spacing: 0.075em;
+  margin: 0 15px 12px;
+}
+:is(#admin-sidebar, #seller-sidebar) [role="navigation"] a,
+:is(#admin-sidebar, #seller-sidebar) button {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 20px;
+  min-height: clamp(52px, 7.65vh, 70px);
+  font-size: clamp(17px, 1.38vw, 22px);
+  font-weight: 600;
+  border-radius: 15px 0 0 15px;
+  margin-bottom: 3px;
+}
+:is(#admin-sidebar, #seller-sidebar) [role="navigation"] a:hover,
+:is(#admin-sidebar, #seller-sidebar) button:hover {
+  background: var(--surface, #19191b);
+  color: var(--ink, white);
+}
+:is(#admin-sidebar, #seller-sidebar) [role="navigation"] a.active {
+  background: #ff650014;
+  color: var(--accent-text, var(--orange));
+}
+:is(#admin-sidebar, #seller-sidebar) a.active:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 60%;
+  width: 5px;
+  background: var(--orange);
+  border-radius: 0 5px 5px 0;
+}
+:is(#admin-sidebar, #seller-sidebar) svg:not(.logo svg) {
+  width: 25px;
+  height: 25px;
+  stroke-width: 2;
+}
+:is(#admin-sidebar, #seller-sidebar) button {
+  margin-top: auto;
+}
+.admin-shell main {
+  padding: 0 clamp(18px, 4vw, 72px) 40px;
+  min-width: 0;
+}
+.admin-bar,
+.admin-list > div,
+.admin-mobile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.admin-bar {
+  height: 84px;
+  border-bottom: 1px solid var(--line, #343434);
+  margin-bottom: 42px;
+  color: var(--muted, #ccc);
+}
+.admin-bar span {
+  color: var(--accent-text, var(--orange));
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+.admin-shell h1 {
+  font:
+    700 clamp(28px, 3vw, 44px)/1.2 "Segoe UI",
+    Arial,
+    sans-serif;
+  margin: 0;
+  text-transform: none;
+  transform: none;
+  letter-spacing: -0.03em;
+}
+.admin-shell p {
+  margin: 8px 0 32px;
+  color: var(--muted, #aaaab0);
+}
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.admin-stats a,
+.admin-list {
+  display: block;
+  background: var(--surface, #161618);
+  border: 1px solid var(--line, #343434);
+  border-radius: 15px;
+  padding: 20px;
+}
+.admin-stats a {
+  color: var(--ink, #ddd);
+}
+.admin-stats a:hover {
+  border-color: var(--orange);
+}
+.admin-stats svg {
+  float: right;
+  color: var(--accent-text, var(--orange));
+  width: 17px;
+}
+.admin-stats b {
+  display: block;
+  color: var(--ink, white);
+  font-size: 32px;
+  margin-top: 16px;
+}
+.admin-list > div {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.admin-list a {
+  color: var(--accent-text, var(--orange));
+  font-size: 14px;
+}
+.admin-list table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.admin-list th,
+.admin-list td {
+  padding: 16px 6px;
+}
+.admin-list th {
+  color: var(--muted, #bababe);
+  font-size: 14px;
+}
+.admin-list td {
+  border-top: 1px solid var(--line, #343434);
+}
+.admin-mobile,
+.admin-shade {
+  display: none;
+}
+@media (max-width: 800px) {
+  .admin-shell {
+    display: block;
+    font-size: 14px;
+  }
+  .admin-mobile {
+    display: flex;
+    position: sticky;
+    top: 0;
+    background: var(--sidebar-bg);
+    padding: 0 20px;
+    height: 64px;
+    z-index: 4;
+  }
+  :is(#admin-sidebar, #seller-sidebar) {
+    display: none;
+    position: fixed;
+    top: 64px;
+    width: min(85vw, 316px);
+    height: calc(100dvh - 64px);
+    z-index: 3;
+    padding-top: 15px;
+  }
+  :is(#admin-sidebar, #seller-sidebar).expanded {
+    display: flex;
+  }
+  :is(#admin-sidebar, #seller-sidebar) .logo {
+    display: none;
+  }
+  .admin-shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    z-index: 2;
+  }
+  .admin-bar {
+    height: 62px;
+    margin-bottom: 28px;
+  }
+  .admin-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .admin-stats a,
+  .admin-list {
+    padding: 14px;
+  }
+}

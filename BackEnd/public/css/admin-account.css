@@ -1,0 +1,24 @@
+.admin-account-page{max-width:1040px;margin:0 auto}
+.admin-account-heading{margin-bottom:24px}
+.admin-account-heading .dashboard-eyebrow{color:#f97316;font-weight:700;letter-spacing:.12em;font-size:11px}
+.admin-account-heading .page-heading{margin:6px 0;color:#0a1733}
+.admin-account-heading .page-subtitle{color:#64748b}
+.admin-account-panel{background:#fff;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 4px 16px #0a173308;overflow:hidden;margin-bottom:20px}
+.admin-account-panel-head{padding:19px 22px;border-bottom:1px solid #e8edf3}
+.admin-account-panel-head h2{font-size:17px;font-weight:700;color:#14223a;margin:0}
+.admin-account-panel-head p{font-size:13px;color:#64748b;margin:5px 0 0}
+.admin-account-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px;padding:22px}
+.admin-account-field{display:flex;flex-direction:column;gap:7px}
+.admin-account-field.full{grid-column:1/-1}
+.admin-account-field label{font-size:13px;font-weight:650;color:#34435c}
+.admin-account-field input{height:43px;border:1px solid #d9e0e9;border-radius:9px;padding:0 12px;color:#14223a;background:#fff}
+.admin-account-field input:focus{outline:0;border-color:#f97316;box-shadow:0 0 0 3px #f973161c}
+.admin-account-field input[readonly]{background:#f7f9fc;color:#64748b}
+.admin-account-help{font-size:12px;color:#7b8799}
+.admin-account-error{font-size:12px;color:#c84646}
+.admin-account-actions{grid-column:1/-1;display:flex;justify-content:flex-end}
+.admin-account-submit{border:0;border-radius:9px;background:#f97316;color:#fff;padding:11px 16px;font-weight:700}
+.admin-account-submit:hover{background:#ea580c}
+.admin-account-success{padding:13px 16px;margin-bottom:18px;border:1px solid #b6e4ca;border-radius:10px;background:#effaf3;color:#166534;font-size:14px}
+.admin-account-badge{display:inline-flex;padding:6px 10px;border-radius:20px;background:#fff1e6;color:#bd5612;font-size:11px;font-weight:700}
+@media(max-width:650px){.admin-account-grid{grid-template-columns:1fr;padding:17px}.admin-account-field.full,.admin-account-actions{grid-column:auto}}

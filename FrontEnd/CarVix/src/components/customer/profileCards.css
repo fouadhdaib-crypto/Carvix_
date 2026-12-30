@@ -1,0 +1,228 @@
+.profile-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 24px;
+}
+.account-card,
+.garage-card {
+  border: 1px solid var(--line, #303034);
+  background: var(--surface, #141416);
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.account-banner {
+  height: 132px;
+  margin: -24px -24px -42px;
+  background:
+    linear-gradient(90deg, #070709b0, transparent),
+    url("/tour/165.webp") center 48% / cover;
+}
+.account-avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--line, #141416);
+  display: grid;
+  place-items: center;
+  position: relative;
+  font: bold 34px Arial;
+  color: #111;
+  background: var(--orange);
+  margin-bottom: 12px;
+}
+.account-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.account-card h3,
+.garage-title h3 {
+  font-size: 24px;
+  line-height: 1.25;
+}
+.account-card small {
+  display: block;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+.account-card dl {
+  border-block: 1px solid var(--line, #333);
+  padding: 20px 0;
+  margin: 22px 0;
+}
+.account-card dt {
+  color: var(--muted, #aaa);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.account-card dd {
+  margin: 6px 0 18px;
+}
+.account-card dd:last-child {
+  margin-bottom: 0;
+}
+.garage-title,
+.garage-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.garage-title {
+  justify-content: space-between;
+}
+.garage-card a {
+  color: var(--accent-text, var(--orange));
+  font-size: 15px;
+  font-weight: 600;
+}
+.garage-card a:hover {
+  text-decoration: underline;
+}
+.garage-row {
+  margin-top: 18px;
+  background: var(--page, #0d0d0f);
+  border: 1px solid var(--line, #323236);
+  border-radius: 14px;
+  padding: 18px;
+}
+.garage-row.selected {
+  border-color: #ff650080;
+  background: linear-gradient(110deg, var(--warm, #2c1b10), var(--surface, #121214) 75%);
+}
+.garage-photo {
+  width: 146px;
+  flex: none;
+}
+.garage-photo img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 9px;
+  background: var(--page, #090909);
+}
+.garage-photo label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--accent-text, var(--orange));
+  font-size: 14px;
+  padding: 9px 0 2px;
+  cursor: pointer;
+}
+.garage-photo input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  opacity: 0;
+}
+.garage-photo label:focus-within {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+.garage-photo label:has(:disabled) {
+  opacity: 0.65;
+  cursor: wait;
+}
+.garage-row h4 {
+  margin: 0;
+  font-size: 18px;
+}
+.garage-row p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+.garage-row a {
+  margin-top: 8px;
+}
+.garage-row span,
+.garage-row button {
+  margin-left: auto;
+  flex: none;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.garage-row span {
+  color: var(--accent-text, #ff994f);
+}
+.garage-row button {
+  border: 1px solid var(--line, #49494c);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.garage-row button:hover {
+  border-color: var(--orange);
+}
+.garage-row button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+@media (max-width: 950px) {
+  .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+@media (max-width: 680px), (min-width: 951px) and (max-width: 1100px) {
+  .garage-card {
+    padding: 16px;
+  }
+  .garage-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+    gap: 12px;
+    align-items: start;
+  }
+  .garage-photo {
+    width: 100%;
+  }
+  .garage-photo img {
+    max-height: 215px;
+  }
+  .garage-row span,
+  .garage-row button {
+    grid-column: 1;
+    margin-left: 0;
+    justify-self: start;
+  }
+}
+
+.garage-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 12px;
+  margin-left: auto;
+  flex: none;
+}
+.garage-row .garage-remove {
+  color: var(--danger, #ff9587);
+  border-color: #ff958740;
+}
+.garage-row .garage-remove:hover {
+  background: var(--warm, #38191a);
+  border-color: #ff9587;
+}
+@media (max-width: 680px), (min-width: 951px) and (max-width: 1100px) {
+  .garage-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-left: 0;
+  }
+}

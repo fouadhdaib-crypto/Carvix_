@@ -1,0 +1,204 @@
+.cv main:has(> .shop-home) {
+  padding-top: 0;
+}
+
+.shop-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(115deg, #161618, #080809 46%);
+  margin-inline: calc(0px - var(--edge));
+  min-height: 31vw;
+  padding: clamp(38px, 4vw, 68px) 5%;
+}
+.shop-banner > img {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  width: 72%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 54%;
+  mask-image: linear-gradient(90deg, transparent, #000 27%);
+}
+.shop-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink, #eee);
+  font: bold 12px Arial;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.shop-kicker:before {
+  content: "";
+  background: var(--orange);
+  width: 34px;
+  height: 3px;
+}
+.cv .shop-copy h1 {
+  font:
+    400 clamp(58px, 6.1vw, 104px)/1.06 Anton,
+    sans-serif;
+  transform: skewX(-9deg);
+  width: fit-content;
+  text-transform: uppercase;
+  margin: 26px 0 34px;
+  letter-spacing: -0.02em;
+}
+.shop-copy h1 span {
+  color: var(--accent-text, var(--orange));
+}
+.shop-actions,
+.shop-actions a,
+.shop-slide-controls,
+.shop-home .cv-row a,
+.shop-categories span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.shop-actions a {
+  border-radius: 9px;
+  padding: 14px 20px;
+  font: bold 15px Arial;
+}
+.shop-actions a + a {
+  background: var(--surface, #101011df);
+  border: 1px solid var(--line, #48484b);
+}
+.shop-slide-controls {
+  position: absolute;
+  right: 3%;
+  bottom: 6%;
+  font: bold 12px Arial;
+  letter-spacing: 1px;
+}
+.shop-slide-controls button {
+  border: 1px solid #ffffff52;
+  background: #080808b0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.shop-slide-controls button:hover,
+.shop-actions a + a:hover {
+  border-color: var(--orange);
+  color: var(--accent-text, var(--orange));
+}
+.shop-home .cv-row {
+  margin: 42px 0 20px;
+  gap: 8px;
+}
+.shop-home .cv-row h2 {
+  margin: 0 3px;
+  font-size: clamp(24px, 2.4vw, 42px);
+}
+.shop-home .cv-row a {
+  font-weight: bold;
+  font-size: 14px;
+  gap: 6px;
+}
+.shop-home .cv-row svg {
+  color: var(--accent-text, var(--orange));
+}
+.shop-categories {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+.cv .shop-categories a {
+  display: block;
+  border: 1px solid var(--line, #2e2e31);
+  background: var(--surface, #151517);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.shop-categories img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.08;
+  object-fit: cover;
+  mask-image: linear-gradient(black 78%, transparent);
+}
+.shop-categories span {
+  padding: 8px 14px 16px;
+  justify-content: space-between;
+  font: bold 15px Arial;
+}
+.shop-categories svg {
+  color: var(--muted, #999);
+  flex: none;
+}
+.cv .shop-categories a:hover {
+  border-color: var(--orange);
+}
+.shop-categories a:hover svg {
+  color: var(--accent-text, var(--orange));
+}
+@media (max-width: 1100px) {
+  .shop-categories {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .shop-banner > img {
+    width: 70%;
+    object-position: 34% center;
+  }
+  .shop-actions a {
+    padding: 11px 13px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .shop-banner {
+    padding: 25px 20px 48vw;
+  }
+  .shop-banner > img {
+    width: 100%;
+    height: 51vw;
+    top: auto;
+    bottom: 0;
+    mask-image: linear-gradient(transparent, black 18%);
+  }
+  .cv .shop-copy h1 {
+    font-size: clamp(40px, 10vw, 62px);
+    margin: 16px 0 22px;
+  }
+  .shop-slide-controls {
+    bottom: 9px;
+    right: 12px;
+  }
+  .shop-slide-controls button {
+    width: 31px;
+    height: 31px;
+  }
+  .shop-kicker {
+    font-size: 10px;
+  }
+  .shop-actions {
+    flex-wrap: wrap;
+  }
+  .shop-actions a {
+    padding: 10px;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .shop-home .cv-row {
+    margin: 30px 0 16px;
+  }
+  .shop-home .cv-row a {
+    font-size: 12px;
+  }
+  .shop-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .shop-categories span {
+    font-size: 14px;
+    padding: 7px 10px 14px;
+    gap: 2px;
+  }
+}

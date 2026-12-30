@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="all-parts" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M36 42h408M36 78h408M36 114h408M36 150h408M36 186h408M36 222h408M36 258h408" stroke="#ffffff" stroke-opacity=".06"/>
+    <g fill="#152947" stroke="#9eb0c8" stroke-width="5"><path d="M77 105h130l18 23v95H73v-98z"/><path d="M263 70h99l19 19v73h-23v52h-91v-56h-24V96z"/><circle cx="131" cy="211" r="31"/><rect x="326" y="195" width="86" height="34" rx="13"/><path d="M280 212h-61l-16-20 15-21h50z"/></g>
+    <g fill="#ff7417"><circle cx="131" cy="211" r="11"/><circle cx="306" cy="121" r="16"/><path d="M94 134h44v14H94zm51 0h44v14h-44z"/><path d="M343 205h10v14h-10zm19 0h10v14h-10z"/></g>
+    <g fill="none" stroke="#d7e1ee" stroke-width="7" stroke-linecap="round"><path d="M86 95l-17-20m142 20l17-20M267 63V49m99 13V49M262 183l-19 18m138-18l18 18"/></g>
+  </symbol>
+  <symbol id="engine" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M38 45h410M38 80h410M38 115h410M38 150h410M38 185h410M38 220h410M38 255h410" stroke="#ffffff" stroke-opacity=".06"/>
+    <path d="M90 123h67V95h75l23 22h77v32h51v67h-34l-17 28H119l-19-29H69v-67h21z" fill="#253b58" stroke="#c5d1df" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M158 98v-31h39v31m24 0V67h39v31m-113 74v48m56-48v48m56-48v48m57-48v48" fill="none" stroke="#8fa2bb" stroke-width="11" stroke-linecap="round"/>
+    <path d="M144 139h157m-157 22h157" stroke="#ff7417" stroke-width="9"/><circle cx="343" cy="169" r="24" fill="#101e35" stroke="#d1dbe7" stroke-width="8"/><circle cx="343" cy="169" r="8" fill="#ff7417"/>
+  </symbol>
+  <symbol id="brakes" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><circle cx="190" cy="151" r="100" fill="#243954" stroke="#c6d2e0" stroke-width="12"/><circle cx="190" cy="151" r="68" fill="#142640" stroke="#879bb4" stroke-width="9"/><circle cx="190" cy="151" r="27" fill="#0b1830" stroke="#ff7417" stroke-width="9"/><g fill="#ff7417"><circle cx="190" cy="82" r="6"/><circle cx="249" cy="117" r="6"/><circle cx="227" cy="184" r="6"/><circle cx="153" cy="203" r="6"/><circle cx="131" cy="117" r="6"/></g><path d="M322 84h62l27 29v81l-29 30h-60l-22-30v-80z" fill="#e76b1d" stroke="#ffc08c" stroke-width="8"/><path d="M319 120h69m-72 30h75m-72 30h67" stroke="#442e2a" stroke-width="10" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="filters" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M89 86h130v139H89z" fill="#e8edf3" stroke="#a8b6c7" stroke-width="8"/><path d="M104 99v112m17-112v112m17-112v112m17-112v112m17-112v112m17-112v112" stroke="#8998aa" stroke-width="8"/><path d="M287 76h94l17 31v108l-18 25h-91l-17-25V106z" fill="#e96b1b" stroke="#ffbe83" stroke-width="8"/><path d="M275 118h119m-119 23h119m-119 23h119m-119 23h119" stroke="#58351f" stroke-width="8"/><ellipse cx="334" cy="76" rx="47" ry="13" fill="#f68a3b" stroke="#ffbe83" stroke-width="6"/><ellipse cx="334" cy="240" rx="46" ry="12" fill="#b94d10"/>
+  </symbol>
+  <symbol id="electrical" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><circle cx="170" cy="151" r="83" fill="#243954" stroke="#c7d3e0" stroke-width="10"/><circle cx="170" cy="151" r="53" fill="#101e35" stroke="#ff7417" stroke-width="12"/><circle cx="170" cy="151" r="24" fill="#c5d1df"/><path d="M170 77v28m73 46h-28m-45 73v-28m-73-45h28m93-52-20 20m-108 0 20 20m108 65-20-20m-108 0 20-20" stroke="#e7edf4" stroke-width="8"/><path d="M295 75h45l-7 57h34l-84 94 13-70h-35z" fill="#ff7417" stroke="#ffc08c" stroke-width="6" stroke-linejoin="round"/><path d="M350 221h65m-53 17h41" stroke="#90a3bc" stroke-width="8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="suspension" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M280 65l-72 165" stroke="#c5d2e0" stroke-width="19" stroke-linecap="round"/><path d="M265 71l40 16-17 22 26 17-18 22 27 17-18 21 28 18-17 23" fill="none" stroke="#ff7417" stroke-width="15" stroke-linejoin="round"/><path d="M188 63h64v23h-64zm-35 157h84v30h-84zm136-177h74v19h-74" fill="#263d5b" stroke="#c4d0de" stroke-width="7"/><circle cx="220" cy="53" r="15" fill="#ff7417" stroke="#ffc08c" stroke-width="6"/><path d="M94 93h48l17 17-17 17H94zm0 69h48l17 17-17 17H94z" fill="#1c304c" stroke="#8fa2bb" stroke-width="7"/>
+  </symbol>
+  <symbol id="cooling" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><rect x="77" y="70" width="186" height="164" rx="11" fill="#253a56" stroke="#b9c7d7" stroke-width="9"/><path d="M99 88v128m20-128v128m20-128v128m20-128v128m20-128v128m20-128v128m20-128v128" stroke="#8fa2b7" stroke-width="8"/><circle cx="351" cy="150" r="78" fill="#152945" stroke="#cad5e1" stroke-width="10"/><circle cx="351" cy="150" r="18" fill="#ff7417"/><g fill="#8397b0"><path d="M350 76c31 14 29 34 10 63-19 29-31 25-27-2 5-28 1-51 17-61m75 73c-10 33-29 35-60 18-31-17-28-29-1-27 29 2 50-5 61 9m-74 77c-32-11-34-30-16-60 18-30 30-27 27 1-3 28 4 50-11 59m-75-74c12-32 31-33 60-14 29 19 25 31-2 27-28-4-50 2-58-13"/></g>
+  </symbol>
+  <symbol id="lighting" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M91 101q46-47 104-41l49 42v96l-48 43q-57 6-105-41z" fill="#253a58" stroke="#c6d2df" stroke-width="9"/><path d="M107 111q37-35 77-34l39 35v74l-39 35q-43 1-77-34z" fill="#f2b75e" stroke="#fff0bb" stroke-width="9"/><path d="M224 119l110-37m-108 67h137m-136 65 108 36" stroke="#ffbf62" stroke-width="10" stroke-linecap="round" opacity=".85"/><path d="M334 83h76m-44 66h66m-67 66h73" stroke="#ff7417" stroke-width="8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="wheels" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><circle cx="239" cy="151" r="112" fill="#101c30" stroke="#596b81" stroke-width="23"/><circle cx="239" cy="151" r="77" fill="#253a56" stroke="#c6d2df" stroke-width="10"/><circle cx="239" cy="151" r="23" fill="#0b1830" stroke="#ff7417" stroke-width="9"/><g stroke="#aebdce" stroke-width="13" stroke-linecap="round"><path d="M239 79v49m0 47v48M167 151h49m47 0h48M189 101l35 35m31 31 35 35m-101 0 35-35m31-31 35-35"/></g><circle cx="239" cy="151" r="8" fill="#ff7417"/>
+  </symbol>
+  <symbol id="transmission" viewBox="0 0 480 300">
+    <rect width="480" height="300" rx="18" fill="#0b1830"/><path d="M0 0h18v300H0z" fill="#ff7417"/><path d="M99 110l59-43h125l50 44-15 100-54 33H147l-50-42z" fill="#253a56" stroke="#c4d0de" stroke-width="9" stroke-linejoin="round"/><circle cx="183" cy="145" r="38" fill="#11203a" stroke="#ff7417" stroke-width="11"/><circle cx="267" cy="166" r="48" fill="#11203a" stroke="#bdcad8" stroke-width="11"/><circle cx="183" cy="145" r="13" fill="#c5d2df"/><circle cx="267" cy="166" r="17" fill="#ff7417"/><path d="M145 94l-19-26m175 33 28-20m-158 152-12 30m119-8 21 27" stroke="#9aadc2" stroke-width="11" stroke-linecap="round"/><path d="M207 145h12m48-28v11m-35 80v12m57-55h12" stroke="#e6edf4" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+</svg>

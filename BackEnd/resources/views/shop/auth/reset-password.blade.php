@@ -1,0 +1,6 @@
+@extends('layouts.shop')
+@section('title','Choose a new password')
+@section('content')
+{{-- SAMPLE DATA: reset token and credentials are visual placeholders. --}}
+<div class="shop-auth-wrap"><a class="shop-auth-brand" href="{{ route('shop.home') }}"><img src="{{ asset('images/carvix-logo.svg') }}" alt="CARVIX home"></a><section class="shop-panel"><span class="eyebrow eyebrow--orange">SECURE YOUR ACCOUNT</span><h1>Choose a new password</h1><p>This sample reset link expires in 60 minutes.</p><x-shop.alert type="error">Sample validation: password confirmation does not match.</x-shop.alert><form action="#" method="POST">@csrf<input type="hidden" name="token" value="sample-reset-token"><label class="shop-field">Email<input type="email" name="email" value="driver@example.com" required></label><label class="shop-field shop-mt-14">New password<input type="password" name="password" autocomplete="new-password" required></label><label class="shop-field shop-mt-14">Confirm new password<input type="password" name="password_confirmation" autocomplete="new-password" required></label><div class="shop-form-actions"><button type="submit" class="button button--orange">Update password</button></div></form></section></div>
+@endsection

@@ -1,0 +1,31 @@
+.admin-sellers { width: 100%; max-width: 100%; overflow-x: clip; }
+.admin-sellers .management-panel { width: 100%; max-width: 100%; }
+.admin-sellers .seller-table { width: 100%; min-width: 0; table-layout: fixed; }
+.seller-table th:nth-child(1), .seller-table td:nth-child(1) { width: 22%; }
+.seller-table th:nth-child(2), .seller-table td:nth-child(2) { width: 20%; }
+.seller-table th:nth-child(3), .seller-table td:nth-child(3) { width: 11%; }
+.seller-table th:nth-child(4), .seller-table td:nth-child(4) { width: 10%; }
+.seller-table th:nth-child(5), .seller-table td:nth-child(5) { width: 14%; }
+.seller-table th:nth-child(6), .seller-table td:nth-child(6) { width: 11%; }
+.seller-table th:nth-child(7), .seller-table td:nth-child(7) { width: 12%; }
+.seller-table th:last-child, .seller-table td:last-child { text-align: right; }
+.seller-table th, .seller-table td { padding-right: 12px; padding-left: 12px; }
+.seller-table td { white-space: normal; }
+.seller-store { display: block; overflow-wrap: anywhere; color: #0a1733; font-size: 16px; font-weight: 700; }
+.seller-store-id, .seller-owner-email { display: block; margin-top: 3px; color: #8792a5; font-size: 12px; font-weight: 400; }
+.seller-owner { display: block; overflow-wrap: anywhere; color: #14223a; font-weight: 600; }
+.seller-payout { display: inline-flex; align-items: center; gap: 6px; color: #64748b; font-size: 12px; }
+.seller-payout::before { width: 7px; height: 7px; background: #a7b1bf; border-radius: 50%; content: ''; }
+.seller-payout.is-ready { color: #13744c; }
+.seller-payout.is-ready::before { background: #16a36a; }
+.seller-account-status { display: inline-flex; align-items: center; padding: 5px 9px; color: #13744c; background: #e8f6ef; border-radius: 99px; font-size: 12px; font-weight: 700; text-transform: capitalize; }
+.seller-account-status.is-inactive { color: #9a5a00; background: #fff4dc; }
+.seller-approve, .seller-activate { color: #13744c; border-color: #ccebd9; }
+.seller-approve:hover, .seller-activate:hover { color: #0d5b3b; background: #effaf3; border-color: #93d7af; }
+@media (max-width: 900px) {
+    .admin-sellers .seller-table { min-width: 820px; }
+}
+@media (max-width: 640px) {
+    .admin-sellers .seller-table { min-width: 820px; }
+    .seller-table th, .seller-table td { padding-right: 10px; padding-left: 10px; }
+}

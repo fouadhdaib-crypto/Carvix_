@@ -1,0 +1,7 @@
+@extends('layouts.shop')
+@section('title','Notifications')
+@section('content')
+{{-- SAMPLE DATA: notification messages, timestamps and read states are placeholders. --}}
+@php $notifications=[['title'=>'Order is preparing','text'=>'CVX-2026-004182 is being prepared by Al Quds Auto Parts.','date'=>'Today · 1:05 PM','unread'=>true],['title'=>'Delivery update','text'=>'Your order CVX-2026-003711 is out for delivery.','date'=>'Yesterday · 9:10 AM','unread'=>true],['title'=>'Welcome to CARVIX','text'=>'Add a vehicle to make fitment information easier to review.','date'=>'Nov 20 · 4:42 PM','unread'=>false]]; @endphp
+<x-shop.breadcrumb :items="['Notifications'=>null]"/><x-shop.page-header eyebrow="ACCOUNT UPDATES" title="Notifications" text="Order, delivery and account messages."/><div class="shop-panel"><div class="shop-form-actions shop-justify-between"><span><strong>2 unread</strong> · sample inbox</span><button type="button" class="shop-quiet-button" data-mark-read>Mark all as read</button></div>@foreach($notifications as $note)<article class="shop-panel shop-notification {{ $note['unread']?'is-unread':'' }}"><span class="shop-notification-icon" aria-hidden="true">{{ $note['unread']?'●':'✓' }}</span><div><strong>{{ $note['title'] }}</strong><p>{{ $note['text'] }}</p><small>{{ $note['date'] }}</small></div><button type="button" class="shop-quiet-button" data-notification-read>Mark read</button></article>@endforeach</div><x-shop.empty-state icon="✓" title="You’re all caught up" text="New updates will appear here."/>
+@endsection

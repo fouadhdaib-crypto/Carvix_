@@ -1,0 +1,115 @@
+/* Keep every token inside the three application shells. */
+:is(.auth, .cv, .admin-shell) {
+  --page: #0b0c0e;
+  --surface: #15171b;
+  --soft: #202329;
+  --line: #30343a;
+  --orange: #ff690a;
+  --ink: #fafafa;
+  --muted: #b6bbc4;
+  --accent-text: #ff832f;
+  --danger: #ff9494;
+  --success: #66e0ae;
+  --radius: 10px;
+  --gap: clamp(14px, 1.6vw, 24px);
+  --shadow: 0 12px 32px #0002;
+  --display: Anton, Impact, sans-serif;
+  color: var(--ink);
+  background-color: var(--page);
+  font-family: Arial, sans-serif;
+}
+[data-theme="light"] :is(.auth, .cv, .admin-shell) {
+  --page: #f3f5f7;
+  --surface: #fff;
+  --soft: #e9edf2;
+  --line: #d4d9df;
+  --ink: #151920;
+  --muted: #515c68;
+  --accent-text: #a53b00;
+  --danger: #aa2029;
+  --success: #006644;
+  --shadow: 0 8px 26px #16243b0b;
+}
+:is(.auth, .cv, .admin-shell) {
+  & :is(button, a, input, select, textarea, summary) {
+    transition:
+      background-color 0.16s,
+      color 0.16s,
+      border-color 0.16s,
+      box-shadow 0.16s;
+  }
+  & :focus-visible {
+    outline: 3px solid var(--accent-text);
+    outline-offset: 3px;
+  }
+  & :is(input, textarea)::placeholder {
+    color: var(--muted);
+    opacity: 1;
+  }
+  &
+    :is(
+      input:not([type="checkbox"], [type="radio"], [type="range"]),
+      select,
+      textarea
+    ) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  & button:disabled {
+    cursor: not-allowed;
+  }
+  & :is(.cv-cta, .auth-submit) {
+    border-radius: 8px;
+    color: #111;
+    background: var(--orange);
+  }
+  & :is(.cv-cta, .auth-submit):hover {
+    background: #ff8a37;
+    color: #080808;
+    box-shadow: 0 5px 22px #ff690a25;
+  }
+  &
+    :is(
+      .cv-empty,
+      .parts-empty,
+      .cv-panel,
+      .cv-toast,
+      .cv-box,
+      .basket-list,
+      .basket-total
+    ) {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  & :is(.cv-pager, .order-pages, .pagination) button {
+    min-height: 38px;
+    border-radius: 7px;
+  }
+  & :is(.order-status, .cv-stock) {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+  & [role="alert"]:not(:empty) {
+    color: var(--danger);
+    overflow-wrap: anywhere;
+  }
+  & .theme-toggle {
+    flex-shrink: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  & .theme-toggle:hover {
+    color: var(--accent-text);
+    border-color: currentColor;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.auth, .cv, .admin-shell) *,
+  :is(.auth, .cv, .admin-shell) *::before,
+  :is(.auth, .cv, .admin-shell) *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
